@@ -1,0 +1,12 @@
+NOT TODAY, REAPER — ACCESO COMO APP EN ANDROID
+
+El paquete es una PWA (aplicación web instalable), NO un APK.
+
+1. Subí TODOS los archivos de esta carpeta, juntos, a un sitio HTTPS (por ejemplo GitHub Pages). El archivo inicial debe llamarse index.html.
+2. Abrí la dirección publicada desde Chrome en tu teléfono Android.
+3. Tocá el menú de tres puntos y elegí «Instalar aplicación» o «Agregar a pantalla principal», según lo que ofrezca Chrome.
+4. Usá el ícono Not Today, Reaper desde la pantalla de inicio. Si Chrome la instala como PWA, se abre en una ventana propia sin barra del navegador.
+
+IMPORTANTE: abrir index.html como archivo local (file://) no permite instalar una PWA.
+IMPORTANTE: antes de cambiar de versión u origen, usá «Exportar respaldo» en la app vieja; luego «Importar respaldo» en la nueva. Datos locales y fotos NO se migran automáticamente entre orígenes.
+El modo sin conexión es para la interfaz cacheada; la identificación y consultas externas siguen necesitando Internet. La instalación final en Android no fue probada.
