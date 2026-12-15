@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "Not Today, Reaper",
+  "short_name": "Not Today, Reaper",
+  "description": "Identificá tus plantas y consultá sus cuidados.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#e9efe4",
+  "theme_color": "#e9efe4",
+  "lang": "es-AR",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
