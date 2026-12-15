@@ -1,0 +1,15 @@
+NOT TODAY, REAPER — CORRECCIÓN DE PUBLICACIÓN PWA
+
+Subí los cuatro archivos de este paquete al nivel principal (raíz) del repositorio not-today-reaper en la rama main, junto a index.html. NO los coloques dentro de una carpeta. Mantené sus nombres exactos.
+
+Archivos:
+manifest.webmanifest
+sw.js
+icon-192.png
+icon-512.png
+
+Si GitHub pregunta, reemplazá los archivos existentes con estos archivos del mismo nombre. No hace falta reemplazar index.html ni borrar tus archivos actuales.
+
+Comprobación: después del commit, abrí https://et-code.github.io/not-today-reaper/manifest.webmanifest y verificá que muestre el JSON en vez de File not found. Si no aparece, revisá que los archivos estén en la raíz y que Pages publique main / (root).
+
+Después, abrí la web en Chrome, actualizala y comprobá si se ofrece instalar. Si ya habías agregado un acceso directo genérico, eliminá ese acceso directo antes de instalar la PWA. No borres los datos del sitio sin respaldar las plantas.
